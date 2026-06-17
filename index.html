@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salamanca Tavern</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter,sans-serif;
+background:#faf8f5;
+color:#222;
+line-height:1.6;
+}
+
+header{
+position:absolute;
+width:100%;
+padding:30px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:10;
+}
+
+.logo{
+color:white;
+font-size:1.5rem;
+font-weight:600;
+letter-spacing:2px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:30px;
+font-weight:500;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+
+.hero-content{
+max-width:700px;
+color:white;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+line-height:1;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.2rem;
+opacity:.95;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:16px 30px;
+background:#b68d40;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+}
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.menu-card{
+background:white;
+padding:30px;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.menu-card h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#b68d40;
+font-weight:700;
+}
+
+.reviews{
+background:white;
+}
+
+.review-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.review{
+padding:30px;
+border:1px solid #eee;
+border-radius:16px;
+}
+
+.cta{
+background:#222;
+color:white;
+text-align:center;
+padding:120px 8%;
+}
+
+.cta h2{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:20px;
+}
+
+footer{
+background:#111;
+color:#aaa;
+text-align:center;
+padding:30px;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:3.5rem;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SALAMANCA TAVERN</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Menú</a>
+<a href="#">Nosotros</a>
+<a href="#">Reservas</a>
+<a href="#">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Una experiencia gastronómica excepcional</h1>
+
+<p>
+Descubra platos cuidadosamente elaborados, ingredientes de calidad y un ambiente único en el corazón de Salamanca.
+</p>
+
+<a href="#" class="btn">Reservar Mesa</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Nuestra Historia</h2>
+
+<div class="about">
+
+<div>
+
+<p>
+Salamanca Tavern combina tradición y modernidad para ofrecer una experiencia inolvidable. Nuestro equipo se dedica a crear momentos especiales a través de una cocina excepcional y un servicio impecable.
+</p>
+
+<br>
+
+<p>
+Ya sea para una comida familiar, una celebración o una cena especial, le damos la bienvenida a nuestro restaurante.
+</p>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Platos Destacados</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+<h3>Entrecot Premium</h3>
+<p>Cocinado a la perfección con guarniciones de temporada.</p>
+<br>
+<div class="price">24 €</div>
+</div>
+
+<div class="menu-card">
+<h3>Linguine de Marisco</h3>
+<p>Pasta fresca con marisco seleccionado.</p>
+<br>
+<div class="price">18 €</div>
+</div>
+
+<div class="menu-card">
+<h3>Hamburguesa Gourmet</h3>
+<p>Carne premium y pan artesanal.</p>
+<br>
+<div class="price">15 €</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="reviews">
+
+<h2 class="section-title">Lo que dicen nuestros clientes</h2>
+
+<div class="review-grid">
+
+<div class="review">
+★★★★★
+<br><br>
+"Excelente comida y un servicio fantástico. Volveremos sin duda."
+</div>
+
+<div class="review">
+★★★★★
+<br><br>
+"Uno de los mejores restaurantes de la zona. Ambiente increíble."
+</div>
+
+<div class="review">
+★★★★★
+<br><br>
+"Todo perfecto desde la llegada hasta el postre."
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>¿Listo para visitarnos?</h2>
+
+<p>Reserve su mesa hoy mismo y disfrute de una experiencia gastronómica única.</p>
+
+<a href="#" class="btn">Reservar Ahora</a>
+
+</section>
+
+<footer>
+
+Vista previa creada por Local Foundry
+
+</footer>
+
+</body>
+</html>
